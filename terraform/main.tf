@@ -2,10 +2,10 @@ module "sandbox" {
   source = "./modules/aft-account-request"
 
   control_tower_parameters = {
-    AccountEmail              = "hxreich+AFT2sandbox@amazon.com"
-    AccountName               = "sandbox-aft-test"
+    AccountEmail              = "hxreich+AFT2sandbox1@amazon.com"
+    AccountName               = "sandbox-aft-1"
     ManagedOrganizationalUnit = "Sandbox"
-    SSOUserEmail              = "hxreich+AFT2sandbox@amazon.com"
+    SSOUserEmail              = "hxreich+AFT2sandbox1@amazon.com"
     SSOUserFirstName          = "Sandbox"
     SSOUserLastName           = "AFT"
   }
