@@ -3,7 +3,7 @@ module "sandbox" {
 
   control_tower_parameters = {
     AccountEmail              = "hxreich+AFT2sandbox@amazon.com"
-    AccountName               = "sandbox-aft"
+    AccountName               = "sandbox-aft-test"
     ManagedOrganizationalUnit = "Sandbox"
     SSOUserEmail              = "hxreich+AFT2sandbox@amazon.com"
     SSOUserFirstName          = "Sandbox"
